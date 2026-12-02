@@ -27,17 +27,17 @@ pwm_limits = {
 # in radians
 ang_limits = {
     0: (0, math.pi / 2),
-    1: (0, (7 * math.pi) / 12),
-    2: (0, (19 * math.pi) / 36),
+    1: (0, math.pi / 2),
+    2: (0, math.pi / 2),
     3: (0, math.pi / 2),
-    4: (0, (7 * math.pi) / 12),
-    5: (0, (19 * math.pi) / 36),
+    4: (0, math.pi / 2),
+    5: (0, math.pi / 2),
     6: (0, math.pi / 2),
-    7: (0, (7 * math.pi) / 12),
-    8: (0, (19 * math.pi) / 36),
+    7: (0, math.pi / 2),
+    8: (0, math.pi / 2),
     9: (0, math.pi / 2),
-    10: (0, (7 * math.pi) / 12),
-    11: (0, (19 * math.pi) / 36),
+    10: (0, math.pi / 2),
+    11: (0, math.pi / 2),
 }
 
 
@@ -196,7 +196,6 @@ class Leg:
         if s2pwm < self.s2.min_pwm or s2pwm > self.s2.max_pwm:
             print("theta2 fail")
             return False
-            print(e)
             
         self.s1.set_pulse(self.s1._rad2pwm(theta1))
         self.s2.set_pulse(self.s2._rad2pwm(theta2))

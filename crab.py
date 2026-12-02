@@ -98,9 +98,9 @@ if config["control_mode"] == "keyboard":
                     leg.position_foot(leg.position[0] + 2, leg.position[1])
         elif config["move_mode"] == "per_servo":
             if keys[pygame.K_w]:
-                servos[selected_servo].relative_ang(1)
+                servos[selected_servo].relative_ang(5)
             if keys[pygame.K_s]:
-                servos[selected_servo].relative_ang(-1)
+                servos[selected_servo].relative_ang(-5)
         try:
             print(sock.recv(512))
         except:
